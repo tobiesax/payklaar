@@ -1,0 +1,185 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PayKlaar • Mokoena Catering</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8f4;color:#042f27;font:14px Arial,sans-serif}button,input{font:inherit;color:inherit;border:0;background:none;padding:12px 16px;border-radius:11px}button{cursor:pointer;font-weight:bold}button:hover{background:#edf2e8}.on,.primary{background:#042f27;color:white}.on:hover,.primary:hover{background:#17644f}header,.row,.stats,nav,.tabs,.flex{display:flex;gap:12px;align-items:center;justify-content:space-between}header{background:white;padding:18px max(5%,(100% - 1180px)/2);border-bottom:1px solid #e2e8e2}header img{width:146px}nav,.tabs{gap:3px}.avatar{display:inline-grid;place-items:center;border-radius:50%;background:#e2f1cd;width:38px;height:38px;font-size:13px;font-weight:bold}main{width:90%;max-width:1180px;margin:36px auto}h1,h2,p{margin:0}h1{font-size:clamp(30px,3vw,44px);letter-spacing:-.06em}h2{font-size:21px;letter-spacing:-.04em}p,small{color:#60736d;line-height:1.5}p{margin-top:7px}.grid{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;margin-top:26px}article{background:white;border:1px solid #e1e8e2;border-radius:22px;padding:26px;min-width:0}.balance{background:#042f27;color:white;position:relative;isolation:isolate;overflow:hidden;border:none;padding:30px}.balance:after{content:'';position:absolute;inset:-200px -120px 0 33%;background:repeating-radial-gradient(ellipse,transparent 0 10px,#d2fa4924 11px 12px);transform:skew(-24deg);z-index:-1;mask-image:linear-gradient(black,transparent)}
+.amount{font-size:clamp(38px,4vw,58px);font-weight:bold;letter-spacing:-.055em;margin:12px 0 22px}.bar{display:flex;height:12px;border-radius:9px;gap:4px;overflow:hidden}.stats{margin-top:24px;font-size:13px}.stats b{display:block;font-size:19px;margin-top:7px}.dot{display:inline-block;width:9px;height:9px;margin-right:7px;border-radius:50%}.note{background:#f3f6ee;border-radius:14px;padding:16px;margin:20px 0;line-height:1.55}.note strong{font-size:19px}.lime{background:#d2fa49;width:100%}.lime:hover{background:#c0ed32}.badge{display:inline-block;padding:6px 10px;border-radius:22px;background:#e6f5e7;color:#176442;font-size:12px;font-weight:bold;white-space:nowrap}.s1{background:#ffede4;color:#a43a21}.s2{background:#fff6d8;color:#84601e}.s3{background:#e9f2fa;color:#47647e}
+.list{margin-top:22px}input{border:1px solid #dce4db;width:100%}.search{max-width:230px}.tabs{justify-content:start;flex-wrap:wrap;margin:18px 0}.tabs button{font-size:13px;padding:8px 12px}.tabs .on{background:#e7f3d4;color:#042f27}.item{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 18px;align-items:center;text-align:left;gap:12px;width:100%;padding:14px 8px;border-top:1px solid #e8eee6;border-radius:0;font-weight:400}.item .flex{justify-content:start}.item small{display:block;margin-top:3px}.item>b{text-align:right}.item .badge{justify-self:start}.head{font-size:12px;color:#64776f;border:none;padding-block:7px}footer{text-align:center;color:#536a60;padding:20px;font-size:13px}dialog{width:min(94%,455px);border:none;border-radius:23px;color:inherit;padding:25px}dialog::backdrop{background:#042f2799}dialog .primary{width:100%;margin-bottom:10px}label{display:block;margin:18px 0}label input{margin-top:6px}dialog p{margin:14px 0}
+@media(max-width:900px){.grid{grid-template-columns:1fr}header{flex-wrap:wrap}nav{order:3;width:100%;justify-content:center}}
+@media(max-width:620px){main{width:94%;margin-top:24px}header img{width:116px}header{font-size:12px}article,.balance{padding:17px}.stats{gap:4px;font-size:11px}.stats b{font-size:15px}.row{flex-wrap:wrap}.search{max-width:none}.item{grid-template-columns:1fr auto;padding:13px 0;gap:7px}.head,.item>i{display:none}.item>b{grid-area:1/2}.item .badge{justify-self:end}.tabs button{font-size:12px;padding:7px}.avatar{width:31px;height:31px}.grid{gap:14px}.list{margin-top:14px}}
+</style><style>
+.actions{display:flex;gap:9px}.actions button,.editor button{min-height:44px}.speak{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#d2fa49;white-space:nowrap}.speak:hover{background:#c5ef36}.editor{width:min(96%,505px);max-height:94dvh}.editor label{margin:13px 0;font-weight:bold}.editor input,.editor select{font-weight:400;font-size:16px;background:white;color:inherit}.editor select{width:100%;padding:12px;border:1px solid #cad9cb;border-radius:12px;margin:9px 0}.editor .primary,.editor .lime{margin:6px 0}.editor small{font-size:13px}.editor summary{cursor:pointer;padding:10px 0}.editor .note{margin:12px 0}.editor .wave{display:flex;height:88px;align-items:center;justify-content:center;gap:5px;background:#042f27;border-radius:16px}.wave i{background:#d2fa49;border-radius:10px;width:5px;height:15px;animation:pulse .65s infinite alternate}@keyframes pulse{to{height:56px}}@media(prefers-reduced-motion:reduce){.wave i{animation:none}}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #288459;outline-offset:2px}.editor .question{background:#fff5d6;padding:12px;border-radius:12px}.question button{display:block;text-align:left;width:100%}.editor button:disabled{opacity:.45;cursor:default}.change{color:#13765a;font-weight:bold}.editor .badge{margin-top:10px}@media(max-width:620px){.editor{width:100%;max-width:100%;height:100dvh;max-height:100dvh;border-radius:0;padding:20px}.actions{width:100%}.actions button{flex:1;padding:10px 5px;font-size:13px}}
+</style>
+<header><img src="payklaar.svg" alt="PayKlaar"><nav></nav><div class="flex"><b>Mokoena Catering</b><span class="avatar">TM</span></div></header>
+<main><div class="row"><div><h1></h1><p>Monday, 15 March 2027 · Demo workspace</p></div><div class="actions"><button class="speak" onclick="create(true)"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/></svg>Speak invoice</button><button class="primary" onclick="create()">＋ New invoice</button></div></div>
+<div id="summary"></div><article class="list"><div class="row"><h2 id="title"></h2><input type="search" class="search" aria-label="Search invoices" placeholder="Search client or invoice" oninput="rows()"></div><div class="tabs"></div><div id="items"></div></article>
+<footer>Sample data only · Changes last until refresh <button onclick="location.reload()">Reset demo</button></footer></main>
+<dialog><div class="row"><h2 id="heading"></h2><button aria-label="Close" onclick="closeEditor()">✕</button></div><div id="body"></div></dialog>
+<script>
+const $=s=>document.querySelector(s),modal=$('dialog'),cash=n=>'R'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),safe=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const data=[['Thabo M.',4500,12],['Nala Events',8250,14],['Olive Studio',6000,17],['Madiba & Co.',6750,19],['Bongi D.',12750,28],['Northside School',3800,10,true]].map(([client,amount,day,paid],i)=>({client,amount,date:'2027-03-'+day,id:21+i,paid}))
+let page=0,filter=0
+const names=['All','Overdue','Due this week','Upcoming','Paid'],colors=['#ffac87','#d2fa49','#72d4ba']
+const state=x=>x.paid?4:x.date<'2027-03-15'?1:x.date<='2027-03-21'?2:3
+const date=x=>new Date(x.date+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})
+const num=x=>'INV-'+String(x.id).padStart(3,'0')
+function draw(){
+$('nav').innerHTML=['Overview','Invoices','Payments'].map((s,i)=>'<button class="'+(page===i?'on':'')+'" onclick="go('+i+')">'+s+'</button>').join('')
+$('h1').textContent=['Good morning, Thandi','Invoices','Payments'][page]
+let totals=[1,2,3].map(n=>data.reduce((a,x)=>a+(state(x)===n?x.amount:0),0)),sum=totals.reduce((a,b)=>a+b,0)
+const balance='<article class="balance">Total owed to you<div class="amount">'+cash(sum)+'</div><div class="bar">'+totals.map((v,i)=>'<div style="background:'+colors[i]+';width:'+v/sum*100+'%"></div>').join('')+'</div><div class="stats">'+totals.map((v,i)=>'<div><span class="dot" style="background:'+colors[i]+'"></span>'+names[i+1]+'<b>'+cash(v).replace(/\.00$/,'')+'</b></div>').join('')+'</div></article>'
+const review='<article><h2>Payment review</h2>'+(data[0].paid?'<p>All deposits matched.</p><div class="note row"><strong>R4,500.00</strong><span class="badge">✓ Paid</span></div><button class="lime" onclick="detail(21)">View INV-021 →</button>':'<p>One EFT needs your confirmation.</p><div class="note row"><div><strong>R4,500.00</strong><br>Ref. T MOK</div><span class="badge s2">Possible match</span></div><button class="lime" onclick="match()">Review match →</button>')+'</article>'
+$('#summary').innerHTML=page===1?'':'<div class="grid">'+balance+review+'</div>'
+$('#title').textContent=page===2?'Paid invoices':'Invoice activity'
+rows()
+}
+function go(i){page=i;filter=i===2?4:0;$('.search').value='';draw()}
+function rows(){
+$('.tabs').innerHTML=page===2?'':names.map((s,i)=>'<button class="'+(filter===i?'on':'')+'" onclick="filter='+i+';rows()">'+s+' '+data.filter(x=>!i||state(x)===i).length+'</button>').join('')
+let r=data.filter(x=>(!filter||state(x)===filter)&&(x.client+' '+num(x)).toLowerCase().includes($('.search').value.toLowerCase()))
+$('#items').innerHTML='<div class="item head"><span>Client / Invoice</span><span>Due date</span><span>Status</span><b>Amount</b></div>'+(r.map(x=>'<button class="item" onclick="detail('+x.id+')"><span class="flex"><span class="avatar">'+safe(x.client.slice(0,2).toUpperCase())+'</span><span><b>'+safe(x.client)+'</b><small>'+num(x)+(x.paused&&!x.paid?' · Paused':'')+'</small></span></span><span>'+date(x)+'</span><span class="badge s'+state(x)+'">'+names[state(x)]+'</span><b>'+cash(x.amount)+'</b><i>›</i></button>').join('')||'<p>No matching invoices.</p>')
+}
+function show(title,html){$('#heading').textContent=title;$('#body').innerHTML=html;modal.showModal()}
+function match(){show('Confirm this EFT?','<p>The amount matches. The reference doesn’t include an invoice number.</p><div class="note"><b>Bank deposit · R4,500.00</b><br>15 March 2027 · Ref. T MOK</div><div class="note"><b>INV-021 · R4,500.00</b><br>Thabo M. · Due 12 March 2027</div><p>Confirming marks the invoice paid and stops reminders in this demo.</p><button class="primary" id="confirm">Confirm match</button><button class="lime" onclick="modal.close()">Leave for later</button>');$('#confirm').onclick=()=>{data[0].paid=true;modal.close();draw()}}
+function detail(id){const x=data.find(i=>i.id===id)
+show(num(x),'<h2>'+safe(x.client)+' · '+cash(x.amount)+'</h2><p>Due '+date(x)+'</p>'+(x.paid?'<div class="note">✓ Paid · Reminders stopped</div>':'<div class="note"><b>WhatsApp preview</b><br>Hi '+safe(x.client)+', a quick reminder that '+cash(x.amount)+(x.job?' for '+safe(x.job):'')+' is due on '+date(x)+' for '+num(x)+'. You can pay by card or EFT. Thank you!</div><button id="pause" class="primary">'+(x.paused?'Resume':'Pause')+' reminders</button>'+(id===21?'<button class="lime" onclick="modal.close();match()">Review incoming EFT</button>':'')))
+if(!x.paid)$('#pause').onclick=()=>{x.paused=!x.paused;modal.close();draw()}}
+let draft,mode,dirty=false,task,active=false,historyText='',issue='',changed='',sample=0
+const samples=['Invoice Thabo M. four thousand five hundred rand for catering, due Friday.','Invoice Thabo four thousand five hundred rand for catering, due Friday.','Invoice Nala Events for venue hire, due next week.','Background noise — speech unclear']
+const fixes=['Change the amount to four thousand seven hundred and fifty rand.','Move the due date to Monday, 22 March.','Background noise — speech unclear']
+const fields=['client','job','amount','date']
+function stopTask(){clearTimeout(task);clearInterval(task);task=null}
+function closeEditor(){
+ if(active&&dirty&&!confirm('Discard this invoice draft?'))return
+ stopTask();active=false;modal.classList.remove('editor');modal.close()
+}
+modal.oncancel=e=>{if(active){e.preventDefault();closeEditor()}}
+function create(voice=false){
+ draft={client:'',job:'',amount:'',date:voice?'':'2027-03-22'}
+ dirty=false;active=true;historyText=issue=changed='';sample=0;modal.classList.add('editor')
+ show('New invoice','');if(voice)ready(false);else edit()
+}
+function screen(title,html){
+ $('#heading').textContent=title
+ $('#body').innerHTML='<span class="badge">Voice demo · Sample text only</span><div aria-live="polite">'+html+'</div>'
+ modal.scrollTop=0;$('#heading').tabIndex=-1;$('#heading').focus()
+}
+function ready(correction){
+ mode=correction;sample=0
+ const options=mode?['Change amount','Change date','Unclear speech']:['Catering invoice','Two clients named Thabo','Missing amount and date','Unclear speech']
+ screen(mode?'Speak a correction':'Speak invoice','<p>This simulation uses sample transcripts. Your microphone stays off.</p><label>Choose an example<select id="example">'+options.map((v,i)=>'<option value="'+i+'">'+v+'</option>').join('')+'</select></label><div class="note" id="phrase"></div><button class="primary" onclick="listen()">Start simulation</button><button class="lime" onclick="edit()">'+(mode?'Back to draft':'Type instead')+'</button>')
+ $('#example').onchange=()=>{sample=Number($('#example').value);$('#phrase').textContent=(mode?fixes:samples)[sample]};$('#example').onchange()
+}
+function listen(){
+ const s=(mode?fixes:samples)[sample];let n=0
+ screen('Simulated listening','<p id="elapsed">0:00 · Playing sample</p><div class="wave" aria-hidden="true">'+Array.from({length:27},(_,i)=>'<i style="animation-delay:-'+(i*0.37%1)+'s"></i>').join('')+'</div><div class="note">'+s+'</div><button class="primary" onclick="processSample()">Stop and review</button><button onclick="cancelSample()">Cancel</button>')
+ task=setInterval(()=>{n++;$('#elapsed').textContent='0:0'+n+' · Playing sample';if(n>=4)processSample()},1000)
+}
+function cancelSample(){stopTask();if(mode)edit();else ready(false)}
+function processSample(){
+ stopTask();screen('Preparing your draft…','<p>Checking the sample details.</p><button onclick="cancelSample()">Cancel</button>')
+ task=setTimeout(()=>{
+ if((mode&&sample===2)||(!mode&&sample===3)){
+ screen('Couldn’t hear clearly','<p>Try a clearer sample or type the details. Your draft is unchanged.</p><button class="primary" onclick="ready(mode)">Try again</button><button class="lime" onclick="edit()">Type instead</button>');return}
+ dirty=true;historyText+=(historyText?' ':'')+(mode?fixes:samples)[sample]
+ if(mode){
+ const key=sample?'date':'amount'
+ changed=sample?'Due date changed to Monday, 22 March 2027.':'Amount changed to R4,750.00'+(draft.amount?' from '+cash(+draft.amount):'')+'.'
+ draft[key]=sample?'2027-03-22':'4750'
+ }else{
+ draft=sample===2?{client:'Nala Events',job:'Venue hire',amount:'',date:''}:{client:sample?'':'Thabo M.',job:'Catering',amount:'4500',date:'2027-03-19'}
+ issue=sample===1?'client':''
+ }
+ edit()
+ },500)
+}
+function edit(){
+ stopTask()
+ screen('Review invoice','<form id="invoice">'+(historyText?'<details><summary>Sample transcript</summary>'+safe(historyText)+'</details>':'')+'<div class="change" role="status">'+safe(changed)+'</div>'+
+ (issue?'<div class="question">Which Thabo?<button type="button" id="first">Thabo M. · Mokoena Events</button><button type="button" id="second">Thabo S. · Studio South</button></div>':'')+
+ '<label>Client<input name="client" maxlength="45" required></label><label>Job description (optional)<input name="job" maxlength="100"></label><label>Amount in rand<input name="amount" type="number" min="0.01" max="9999999" step="0.01" required></label><label>Due date<input name="date" type="date" min="2000-01-01" max="2100-12-31" required></label><small id="exact"></small><p id="hint"></p><button type="button" class="lime" id="correct">Speak a correction</button><button class="primary" id="add">Add demo invoice</button><small>Nothing will be sent. Refreshing clears demo invoices.</small></form>')
+ const f=$('#invoice')
+ function update(){
+ const missing=issue?'Choose a client above.':!draft.client.trim()?'Who is the invoice for?':!draft.amount||!f.elements.amount.validity.valid?'What is the exact amount?':!draft.date||!f.elements.date.validity.valid?'Which date is it due?':''
+ $('#hint').textContent=missing;$('#add').disabled=!!missing
+ $('#exact').textContent=draft.date?new Date(draft.date+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):''
+ }
+ fields.forEach(k=>{const el=f.elements[k];el.value=draft[k];el.oninput=()=>{draft[k]=el.value;dirty=true;changed='';$('.change').textContent='';update()}})
+ if(issue){f.elements.client.readOnly=true;['first','second'].forEach((v,i)=>$('#'+v).onclick=()=>{draft.client=i?'Thabo S.':'Thabo M.';issue='';edit()})}
+ $('#correct').onclick=()=>ready(true);update()
+ f.onsubmit=e=>{e.preventDefault();if(!active||$('#add').disabled)return
+ let x={...draft,client:draft.client.trim(),amount:+draft.amount,id:data.length+21}
+ data.push(x);dirty=false;closeEditor();go(1);detail(x.id);$('#body').insertAdjacentHTML('afterbegin','<p role="status">Demo invoice added. Nothing sent.</p>')}
+}
+draw()
+</script><style>
+nav{flex-wrap:wrap}nav button{padding-inline:12px}
+#pilot .bank{padding:26px;background:#042f27;color:white;border-radius:22px;margin:24px 0;position:relative;overflow:hidden}
+#pilot .bank p{color:#d4e5de}#pilot .bank h2{color:#d2fa49}
+#pilot .bank button{background:#d2fa49;color:#042f27}
+#pilot .metric{font-weight:bold;font-size:clamp(24px,3vw,40px);letter-spacing:-.05em;margin:12px 0}
+#pilot .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+#pilot .ledger{display:grid;grid-template-columns:2fr 1fr 1fr 1.35fr;gap:12px;padding:16px 0;border-top:1px solid #e1e9e1;align-items:center}
+#pilot .ledger small{display:block;margin-top:5px}#pilot .ledger button{padding:9px 12px}
+#pilot .ledger>:last-child{justify-self:end}
+#pilot .alert{background:#fff2ce;color:#684412;padding:16px;border-radius:12px;margin:12px 0}
+#pilot details{margin:20px 0;border-radius:16px;background:white;padding:20px}
+#pilot summary{font-weight:bold;cursor:pointer}
+#pilot .tabs{flex-wrap:wrap}#pilot .row{flex-wrap:wrap}
+#pilot button{min-height:44px}
+#pilot .line{display:flex;justify-content:space-between;padding:11px 0;gap:10px}
+@media(max-width:780px){#pilot .tiles{grid-template-columns:1fr}#pilot .ledger{grid-template-columns:1fr 1fr}#pilot .ledger>:nth-child(even){justify-self:end}#pilot .ledger.headings{display:none}#pilot .ledger>:nth-child(2):before{content:'Statement  ';font-size:11px}#pilot .ledger>:nth-child(3):before{content:'Feed  ';font-size:11px}#pilot .bank{padding:19px}nav button{padding:10px 7px}}
+</style>
+<main id="pilot" hidden></main>
+<script>
+const root=document.querySelector('main'),pilot=document.querySelector('#pilot')
+let lag=false,decision='',view=0,logbook=[]
+const entries=[
+ ['28 Feb','Card payout · Batch 09',4830,'Payout matched'],
+ ['24 Feb','EFT · T MOK',4500,'Review match'],
+ ['19 Feb','Kitchen hire',-1800,'Expense'],
+ ['12 Feb','EFT · INV-018',3200,'Invoice matched'],
+ ['06 Feb','Supplies',-2300,'Expense'],
+ ['03 Feb','EFT · INV-017',6800,'Invoice matched']]
+const total=a=>a.reduce((s,r)=>s+r[2],10000)
+function navPilot(){
+ const open=location.hash==='#fnb'
+ root.hidden=open;pilot.hidden=!open
+ let btn=$('#bankNav')
+ if(!btn){btn=document.createElement('button');btn.id='bankNav';btn.textContent='FNB pilot';btn.onclick=()=>location.hash='fnb';$('nav').append(btn)}
+ Array.from($('nav').children).forEach((el,i)=>el.className=(open?el===btn:i===page)?'on':'')
+ if(open)paint()
+}
+function heading(){return lag?'All reminders on hold':!decision?'One reminder on hold':'Feed checks complete'}
+function paint(){
+ const closing=total(entries),feed=total(lag?entries.slice(1):entries),diff=closing-feed
+ pilot.innerHTML=`<div class="row"><div><h1>Bank reconciliation</h1><p>February 2027 · Mokoena Catering · Fictional month-end test</p></div><button class="primary" onclick="resetPilot()">Reset pilot</button></div>
+ <section class="bank"><div class="row"><div><h2>FNB Business &nbsp; •••• 4021</h2><p>Read-only simulation · Feed through ${lag?'27':'28'} February, 23:59 SAST</p></div><button onclick="delayFeed()">${lag?'Restore & recheck':'Simulate feed delay'}</button></div>
+ <div style="border-top:1px solid #ffffff30;margin-top:20px;padding-top:17px" role="status"><b>${heading()}</b><p>${lag?'The final deposit is missing. Follow-ups stay paused until the gap is resolved.':decision?'The bank records agree. No reminders are sent during the pilot.':'The balances agree. Thabo’s invoice still needs a decision because the reference is incomplete.'}</p></div></section>
+ <div class="tiles">${[['Statement closing balance',closing,'28 February · 6 transactions'],['Calculated feed balance',feed,lag?'5 of 6 transactions':'6 of 6 transactions'],['Statement difference',diff,lag?'1 missing payout':'All bank entries agree']].map(([a,b,c])=>`<article><b>${a}</b><div class="metric">${cash(b)}</div><span class="badge ${b===diff&&lag?'s1':''}">${c}</span></article>`).join('')}</div>
+ <article class="list"><div class="row"><h2>Statement vs bank feed</h2><small>Opening balance · R10,000.00</small></div>
+ <div class="tabs">${['All entries','Needs review · '+(Number(!decision)+Number(lag)),'Card payouts'].map((s,i)=>`<button class="${view===i?'on':''}" onclick="view=${i};paint()">${s}</button>`).join('')}</div>
+ <div class="ledger headings"><b>Transaction</b><b>Statement</b><b>Bank feed</b><b>Allocation</b></div>
+ ${entries.map(([date,label,amt,status],i)=>{
+ if(view===1&&!(i===0&&lag||i===1&&!decision)||view===2&&i!==0)return ''
+ let price=(amt<0?'−':'')+cash(Math.abs(amt))
+ let action=i===0?`<button class="badge ${lag?'s1':''}" onclick="batch()">${lag?'Missing payout':'Payout details'} ↗</button>`:i===1?`<button class="${decision?'badge':'primary'}" onclick="reviewEft()">${decision?decision+' · Undo':'Review match →'}</button>`:`<span class="badge ${amt<0?'s3':''}">${status}</span>`
+ return `<div class="ledger"><div><b>${label}</b><small>${date}</small></div><span>${price}</span><span>${i===0&&lag?'Missing':price}</span>${action}</div>`
+ }).join('')}
+ ${view===1&&decision&&!lag?'<p>No unresolved entries.</p>':''}</article>
+ <details><summary>Invoice INV-019 · ${decision==='Matched'?'Paid':'R4,500 outstanding'}</summary><p>Thabo M. · Catering · Due 23 February</p><p>${decision==='Matched'?'Applied R4,500.00. Balance R0.00. Reminders stopped.':lag?'All reminders held during feed delay.':decision?'Deposit classified as unrelated. Invoice still open.':'Reminder held for manual review.'}</p><button onclick="reviewEft()">View decision →</button></details>
+ <details><summary>Pilot activity · ${logbook.length}</summary>${logbook.map(v=>'<p>'+v+'</p>').join('')||'<p>No decisions yet.</p>'}</details>
+ <footer>Sandbox only · Separate from March invoices · No account connected or messages sent</footer>`
+}
+function audit(v){logbook.unshift(new Date().toLocaleTimeString('en-ZA',{hour:'2-digit',minute:'2-digit'})+' · Demo owner · '+v)}
+function delayFeed(){lag=!lag;audit(lag?'Simulated missing batch 09. Reminders held.':'Batch 09 restored once. Statement rechecked.');paint()}
+function batch(){show('Card payout · Batch 09','<p>Two clients paid by card. Their invoices remain paid while the provider settles.</p><div class="note">INV-015 · R3,000.00<br>INV-016 · R2,000.00<br>Sample fees · −R170.00<hr><b>Net payout · R4,830.00</b></div><p>'+(lag?'Missing from the delayed feed. Restore the feed to recheck.':'One matching bank credit. No duplicate invoice payment.')+'</p>')}
+function reviewEft(){show('Review the R4,500 EFT','<p>The amount matches, but the bank reference doesn’t identify the invoice. Confirm only if you recognise the payment.</p><div class="note"><b>24 Feb · T MOK</b><br>Posted credit · R4,500.00</div><div class="note"><b>INV-019 · Thabo M.</b><br>Catering · R4,500.00 due 23 Feb</div>'+(decision?'<p>Decision · '+decision+'</p><button class="primary" id="undo">Undo decision</button>':'<button class="primary" id="apply">Match to INV-019</button><button id="other">Unrelated deposit</button><button onclick="modal.close()">Decide later</button>'))
+ if(decision)$('#undo').onclick=()=>resolveEft('')
+ else{$('#apply').onclick=()=>resolveEft('Matched');$('#other').onclick=()=>resolveEft('Unrelated')}}
+function resolveEft(v){decision=v;audit('T MOK · '+(v||'Decision reversed')+' · INV-019');modal.close();paint()}
+function resetPilot(){decision='';lag=false;view=0;logbook=[];paint()}
+const originalDraw=draw,originalGo=go
+draw=function(){originalDraw();navPilot()}
+go=function(i){if(location.hash==='#fnb')location.hash='';originalGo(i)}
+window.addEventListener('hashchange',navPilot);navPilot()
+</script></html>
+
