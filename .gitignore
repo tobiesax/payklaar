@@ -6,3 +6,5 @@ voice.mp3
 *.zip
 .vercel/
 !03-Website/PayKlaar-Amapiano.mp4
+
+/resend key.txt

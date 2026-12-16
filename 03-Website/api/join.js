@@ -73,7 +73,7 @@ export default async function handler(req, res) {
   }
 
   // 3. Welcome email (skipped for repeat signups so nobody gets two).
-  if (!duplicate) {
+  if (!duplicate && (!process.env.FROM_EMAIL.includes("@resend.dev") || email === process.env.TEST_RECIPIENT)) {
     const sent = await resend('/emails', {
       from: process.env.FROM_EMAIL,
       to: [email],
@@ -97,3 +97,4 @@ export default async function handler(req, res) {
 
   return res.status(200).json({ ok: true, duplicate });
 }
+

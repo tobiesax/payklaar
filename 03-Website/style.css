@@ -85,3 +85,103 @@ h1{font-size:13.6vw;margin:22px 0}p{font-size:17px}
 h2{margin-bottom:28px}.plumber{margin-bottom:28px}footer{flex-direction:column;gap:12px;font-size:14px}
 }
 
+
+small:before{display:none}
+.brand img{width:198px}
+.btn,.grid button,.hero button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px}
+.btn:not(:disabled):after,.grid button:after{content:"→";font:22px/1 Arial;transition:transform .25s}
+.btn:hover:after,.grid button:hover:after{transform:translateX(4px)}
+.btn:active,.grid button:active,.hero button:active{transform:scale(.97)}
+.hero .btn{padding:16px 24px;gap:18px}
+.hero button svg{width:27px;height:27px}
+.strip b{border:0;width:32px;height:32px}
+.strip svg{width:27px;height:27px}
+.strip div{font-size:17px}
+#how h3 span{display:block;font-size:14px;color:#147455;letter-spacing:0;margin-bottom:8px}
+.two article{padding-top:27px}
+.two svg{color:var(--lime);width:34px;height:34px}
+.two h3{margin-top:14px}
+@media(max-width:950px){
+.brand img{width:clamp(135px,43vw,183px)}
+.strip{gap:22px 12px}
+.strip div{font-size:15px}
+}
+@media(max-width:760px){
+header{padding:14px 5%}
+header .btn{font-size:13px;padding:10px 14px;gap:7px}
+.hero{padding-top:34px;padding-bottom:32px}
+.hero h1{font-size:min(14.2vw,80px);margin:19px 0}
+.hero p{font-size:16px}
+.hero .actions{gap:14px;margin:22px 0 12px}
+.hero .btn{padding:13px 16px;gap:10px;font-size:14px}
+.hero button{gap:6px;font-size:14px}
+.hero button svg{width:23px}
+.hero aside{max-width:35ch}
+.strip{grid-template-columns:1.18fr 1fr;padding:25px 4%;gap:21px 8px}
+.strip div{font-size:clamp(12px,3.45vw,16px);gap:7px;letter-spacing:-.025em}
+.strip b,.strip svg{width:23px;height:23px}
+.two article{display:grid;grid-template-columns:34px 1fr;gap:8px 14px;padding:23px 0;align-items:center}
+.two h3{margin:0;font-size:21px}
+.two p{grid-column:2;margin:0}
+.two svg{width:29px;height:29px}
+#join .btn{width:100%}
+}
+@media(max-width:360px){
+header .btn{padding:9px 11px;font-size:12px}
+.hero .actions{gap:10px}
+.hero .actions button,.hero .actions .btn{font-size:12px;gap:5px}
+.hero .btn{padding:11px}
+.strip div{gap:4px}
+.strip b,.strip svg{width:19px;height:19px}
+}
+@keyframes arrive{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@keyframes ring{0%,100%{box-shadow:0 0 0 0 #126b5000}40%{box-shadow:0 0 0 6px #126b501c}}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+header,.hero article>*,.lead,.toast{animation:arrive .62s cubic-bezier(.2,.8,.2,1) backwards}
+.hero h1{animation-delay:.08s}.hero p{animation-delay:.16s}.hero .actions,.hero aside{animation-delay:.24s}.lead{animation-delay:.28s}.toast{animation-delay:.62s}
+.hero .btn{animation:ring 2.1s 1s 2}
+}
+@media(prefers-reduced-motion:reduce){*,:after{transition:none!important}}
+.man{background-image:url(img/received.webp)}
+.hero em{color:#07553d;-webkit-text-stroke:.012em currentColor;letter-spacing:-.058em}
+p,aside,.toast span{color:#28483f}
+aside{font-size:14px}
+.two p{color:#ebf6ef}
+h2,h3{text-wrap:balance}
+#how h2{line-height:1.01;letter-spacing:-.055em;margin-top:15px}
+#how h3{letter-spacing:-.04em}
+.hero small{color:#254a40;font-size:14px}
+@media(max-width:760px){
+#how h2{font-size:clamp(38px,12vw,59px)}
+.hero p{font-size:17px;line-height:1.48}
+.hero aside{max-width:38ch}
+#how h3{font-size:clamp(22px,6.1vw,27px)}
+}
+@media(max-width:360px){.hero .actions{display:grid;grid-template-columns:1fr}.hero .actions button,.hero .actions .btn{font-size:14px}.hero .actions{gap:2px}}
+@keyframes glide{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+@keyframes lift{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes unveil{from{clip-path:inset(0 0 100% 0 round 9%)}to{clip-path:inset(-20% -20% -20% -20% round 9%)}}
+@media(prefers-reduced-motion:no-preference){
+.btn:not(:disabled):after,.grid button:after{animation:glide 1.5s ease-in-out 3}
+.btn:not(:disabled):is(:hover,:focus-visible):after,.grid button:is(:hover,:focus-visible):after{animation:glide .96s ease-in-out infinite}
+.hero .btn{animation:none}
+.hero h1{animation:lift .78s .12s both}
+.hero em{display:inline-block;animation:lift .8s .34s both}
+.hero p{animation-delay:.46s}.hero .actions,.hero aside{animation-delay:.58s}
+.lead{animation:unveil 1s .32s cubic-bezier(.25,.8,.22,1) backwards}
+.toast{animation:lift .72s .97s both}
+}
+.hero .actions button,#how .grid button,#video .actions button,.close,#film button.close{
+ border:1.5px solid var(--ink);border-radius:999px;color:var(--ink);padding:11px 19px;min-height:48px;transition:background-color .2s,transform .2s
+}
+.hero .actions button:hover,#how .grid button:hover,#video .actions button:hover,.close:hover{background:#eaf6d7}
+#how .grid button{padding-inline:22px}
+#film button[aria-label="Close video"]{border:1.5px solid white;border-radius:50%;width:44px;height:44px}
+.close{min-width:44px;min-height:44px;padding:4px}
+@media(max-width:760px){
+.hero .actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.hero .actions button,.hero .actions .btn{padding:10px 6px;min-height:48px;font-size:clamp(12px,3.4vw,15px);gap:6px;white-space:nowrap}
+.hero .actions button svg{width:20px}
+}
+@media(max-width:350px){.hero .actions{grid-template-columns:1fr}.hero .actions button,.hero .actions .btn{font-size:14px}}
