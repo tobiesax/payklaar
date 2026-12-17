@@ -72,9 +72,20 @@ async function main(){
  const ai=key?async data=>{
  const r=await fetch('https://api.openai.com/v1/responses',{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify({model:'gpt-4.1-mini',store:false,instructions:brief,input:JSON.stringify(data),max_output_tokens:900}),signal:AbortSignal.timeout(60000)})
  const j=await r.json()
- if(!r.ok||j.status!=='completed')throw Error('AI request failed')
+ if(!r.ok||j.status!=='completed')throw Error('API status '+r.status+' '+(j.error?.code||j.status))
  return j.output.flatMap(x=>x.content||[]).filter(x=>x.type==='output_text').map(x=>x.text).join('\n')
  }:null
+ if(process.env.PK_FIRST_CAMPAIGN==='yes'&&s.owner&&ai&&!s.pending&&!s.drafts.length){
+ const idea='Create three short Instagram ads for Johannesburg plumbers chasing unpaid invoices. Use three distinct angles: awkward reminders, time back after work and clarity about cash flow. Include headline, caption, visual direction and PayKlaar waitlist link for each. No hashtags or invented testimonials.'
+ try{
+ const copy=await ai({idea,preferences:s.lessons.slice(-8)})
+ if(!copy?.trim())throw Error('No text returned')
+ s.drafts.push({id:1,idea,copy:copy.slice(0,3500),status:'Draft',created:new Date().toISOString()})
+ s.pending='#1 · Private campaign draft only\n'+s.drafts[0].copy
+ save()
+ console.log('Draft saved. Sending to paired private chat.')
+ }catch(e){console.error('Campaign test failed. Check API access and billing.',e.message.startsWith('API status')?e.message:'');process.exitCode=1;return}
+ }
  while(true){
  try{
  if(s.pending){await tg('sendMessage',{chat_id:s.owner,text:s.pending,link_preview_options:{is_disabled:true}});delete s.pending;save()}
@@ -90,4 +101,5 @@ async function main(){
  }
 }
 if(process.argv[1]===fileURLToPath(import.meta.url))main().catch(()=>{console.error('Startup failed. Check Telegram token, internet and saved state.');process.exitCode=1})
+
 
