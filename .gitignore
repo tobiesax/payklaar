@@ -8,3 +8,18 @@ voice.mp3
 !03-Website/PayKlaar-Amapiano.mp4
 
 /resend key.txt
+
+# Local credentials and private marketing history
+*.pem
+*.key
+*.pfx
+*.p12
+*.env
+*.secret
+*key.txt
+*token.txt
+OpenAI.xml
+Telegram.xml
+state.json
+state.json.tmp
+*.log

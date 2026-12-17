@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-ZA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PayKlaar — WhatsApp invoice reminders for South Africa</title>
+<meta name="description" content="Follow up on unpaid invoices over WhatsApp, accept card and EFT payments and see who still owes you. South Africa · Planned launch 2027.">
+<link rel="stylesheet" href="style.css?v=3"></head><body>
+<header><a class="brand" href="#"><img src="payklaar.svg" alt="PayKlaar"></a><nav><a href="#how">How it works</a><a href="#security">Security</a><a href="#faq">Questions</a></nav><a class="btn" href="#join">Join the waitlist</a></header>
+<main>
+<section class="hero"><article><small>South Africa · Planned launch 2027</small>
+<h1>Stop chasing.<br><em>Get paid.</em></h1>
+<p>PayKlaar follows up on WhatsApp and tracks card and EFT payments. Once a payment matches an invoice, reminders stop.</p>
+<div class="actions"><a class="btn" href="#join">Get early access</a><button onclick="playLaunch()"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-play lucide-play-circle" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"></path><circle cx="12" cy="12" r="10"></circle></svg> Watch preview</button></div>
+<aside>Free to join. Founding members get a reduced rate at launch.</aside></article>
+<div class="photo lead" role="img" aria-label="Caterer checking a payment in her kitchen"><div class="toast"><i>✓</i><div>Payment received<strong>R4,500.00</strong></div><span>INV-021</span></div></div></section>
+<div class="strip"><div><b><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>WhatsApp</title><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></b>WhatsApp reminders</div><div><b><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-credit-card" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line><path d="M6 14h2"></path></svg></b>Card and EFT</div><div><b>R</b>Rand invoicing</div><div><b><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg></b>POPIA by design</div></div>
+<section id="how"><small>How it works</small><h2>Invoice once.<br>We follow up.</h2>
+<div class="grid">
+<article><div class="photo chef" role="img" aria-label="Business owner on a call"></div><h3><span>Step 1</span>Set your reminders</h3><p>Add your invoice, choose a friendly or firm tone and set the timing. Each WhatsApp reminder includes a payment link.</p><button onclick="preview(0)">See a reminder</button></article>
+<article><div class="photo man" role="img" aria-label="Business owner showing a Payment received confirmation"></div><h3><span>Step 2</span>Track incoming payments</h3><p>See when you have been paid. PayKlaar matches EFTs by amount and reference and asks you to confirm unclear payments.</p><button onclick="preview(2)">See a match</button></article>
+<article><div class="photo laptop" role="img" aria-label="Business owner reviewing cash flow"></div><h3><span>Step 3</span>See what’s still owed</h3><p>Check who still owes you, which invoices are overdue and how much to expect this week. Track rand amounts, VAT and payment references together.</p><button onclick="preview(3)">View cash flow</button></article>
+</div></section>
+<section id="security"><small>Security and privacy</small><h2>Your money goes<br>straight to you.</h2>
+<div class="grid two"><article><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-landmark" aria-hidden="true"><path d="M10 18v-7"></path><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"></path><path d="M14 18v-7"></path><path d="M18 18v-7"></path><path d="M3 22h18"></path><path d="M6 18v-7"></path></svg><h3>Paid into your account</h3><p>A registered South African payment provider will process card payments directly into your bank account.</p></article>
+<article><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg><h3>Read-only access</h3><p>PayKlaar reads deposit notifications to match EFTs. It can’t move your money.</p></article>
+<article><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg><h3>POPIA by design</h3><p>Client details are used only to collect what you’re owed. You can delete them at any time.</p></article>
+<article><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-square-check" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.7.7 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"></path><path d="m9 11 2 2 4-4"></path></svg><h3>You approve the wording</h3><p>Review messages before they go out and pause reminders for individual clients whenever you need to.</p></article></div></section>
+<section id="faq"><h2>Questions</h2><div>
+<details><summary>How much will it cost?</summary><p>A small monthly fee. We’ll share prices before launch. Founding members on the waitlist get a reduced rate.</p></details>
+<details><summary>Do my clients need to download anything?</summary><p>No. They open a secure payment link from WhatsApp.</p></details>
+<details><summary>Which banks will it work with?</summary><p>Clients can pay by card. EFT matching will start with deposit notifications from major South African banks.</p></details>
+<details><summary>When does PayKlaar launch?</summary><p>In South Africa in 2027. People on the waitlist get access first.</p></details></div></section>
+<section id="join"><div class="photo plumber" role="img" aria-label="Plumber working with his phone set aside"></div>
+<form><h2>Get paid without the chasing.</h2><p>Join for early access and founding-member pricing.</p>
+<label>Name<input required name="Name" autocomplete="name"></label>
+<label>Email<input required type="email" name="Email" autocomplete="email"></label>
+<label>WhatsApp number (optional)<input name="WhatsApp" type="tel" autocomplete="tel"></label>
+<label>Type of business<select required name="Business"><option value="">Choose one</option><option>Trades</option><option>Creative or design</option><option>Events or catering</option><option>Professional services</option><option>Other</option></select></label>
+<div class="hp" aria-hidden="true"><label>Company website<input name="company" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn">Join the waitlist</button><aside role="status">We’ll only contact you about PayKlaar, in line with POPIA.</aside></form></section>
+</main>
+<footer>PayKlaar · Johannesburg, South Africa <a href="mailto:hello@payklaar.co.za">hello@payklaar.co.za</a></footer>
+<dialog id="video"><button class="close" aria-label="Close" onclick="this.parentElement.close()">×</button><small>Product preview</small><h3>Mokoena Catering</h3><div id="scene" aria-live="polite"></div><progress max="4"></progress><div class="actions"><button id="pause" onclick="togglePlay()">Pause</button><button onclick="next()">Next →</button></div><aside>Names and amounts are examples.</aside></dialog>
+<script>
+const scenes=[
+['INV-021 · 3 days late','R4,500.00','WhatsApp reminder sent','Hi Thabo, a quick reminder that invoice INV-021 is due. You can pay by card or EFT using the link below. Thanks!'],
+['Your reminder schedule','Follow-ups','Due date · Friendly reminder','Day 3 · Follow-up<br>Day 7 · Firmer reminder<br>Day 14 · Flag for your review'],
+['EFT · MOKOENA INV021','R4,500.00','✓ Matched to INV-021','Payment received. All further reminders for this invoice have stopped.'],
+['Still owed to you','R38,250.00','12 open invoices','Not yet due · R21,000<br>Due this week · R12,750<br>Overdue · R4,500']]
+const modal=document.querySelector('dialog'),pauseBtn=document.querySelector('#pause')
+let step,timer
+function draw(){
+ const [a,b,c,d]=scenes[step]
+ document.querySelector('#scene').innerHTML=a+'<strong>'+b+'</strong><b>'+c+'</b><p>'+d+'</p>'
+ document.querySelector('progress').value=step+1
+ pauseBtn.nextElementSibling.textContent=step===3?'Replay ↻':'Next →'
+ clearTimeout(timer)
+ timer=null
+ if(step<3)togglePlay()
+ else pauseBtn.textContent='Done'
+}
+function preview(n=0){step=n;modal.showModal();draw()}
+function next(){step=(step+1)%4;draw()}
+function togglePlay(){
+ if(step===3)return modal.close()
+ if(timer){clearTimeout(timer);timer=null;pauseBtn.textContent='Resume'}
+ else{timer=setTimeout(next,6500);pauseBtn.textContent='Pause'}
+}
+modal.onclose=()=>clearTimeout(timer)
+document.querySelector('form').onsubmit=async function(e){
+ e.preventDefault()
+ const form=this,btn=form.querySelector('button.btn'),status=form.querySelector('aside')
+ const data=Object.fromEntries(new FormData(form))
+ const q=new URLSearchParams(location.search)
+ data.source=['utm_source','utm_medium','utm_campaign','utm_content'].map(k=>q.get(k)||'').join('|')
+ btn.disabled=true;btn.textContent='Joining…'
+ try{
+  const r=await fetch('/api/join',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+  const j=await r.json().catch(()=>({}))
+  if(!r.ok)throw new Error(j.error||'Something went wrong')
+  form.innerHTML='<h2>You’re on the list.</h2><p>Thanks'+(data.Name?', '+data.Name.split(' ')[0].replace(/[<>&]/g,''):'')+'. We’ve sent a confirmation to your email. Founding-member pricing is yours when we launch.</p>'
+  if(window.fbq)fbq('track','Lead')
+ }catch(err){
+  btn.disabled=false;btn.textContent='Join the waitlist'
+  status.textContent=(err.message||'Something went wrong')+'. Please try again, or email hello@payklaar.co.za.'
+ }
+}
+</script><dialog id="film" aria-label="PayKlaar launch video" style="width:min(94vw,940px);padding:16px;background:#042f27;color:white">
+<div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:10px"><strong style="font-size:18px">PayKlaar · Product preview</strong><button type="button" aria-label="Close video" style="font-size:28px;padding:4px 10px" onclick="this.closest('dialog').close()">×</button></div>
+<video controls playsinline preload="none" style="display:block;width:100%;aspect-ratio:16/9;max-height:70dvh;background:#042f27" src="../../03-Website/PayKlaar-Amapiano.mp4"><track kind="captions" srclang="en" label="English" src="data:text/vtt;base64,V0VCVlRUCgoxCjAwOjAwOjAwLjIwMCAtLT4gMDA6MDA6MDEuMzYwCk1lZXQgUGF5S2xhYXIuCgoyCjAwOjAwOjAxLjQwMCAtLT4gMDA6MDA6MDMuODAwCllvdSBkaWQgdGhlIHdvcmsuCk5vdyB5b3XigJlyZSBjaGFzaW5nIHRoZSBtb25leS4KCjMKMDA6MDA6MDMuOTUwIC0tPiAwMDowMDowNy4yMDAKQW5kIG5vYm9keSBlbmpveXMgc2VuZGluZyB0aGF0CuKAnGp1c3QgZm9sbG93aW5nIHVw4oCdIG1lc3NhZ2UuCgo0CjAwOjAwOjA3LjQwMCAtLT4gMDA6MDA6MDkuODAwCldpdGggUGF5S2xhYXIsIHlvdSBhZGQgeW91ciBpbnZvaWNlIG9uY2UuCgo1CjAwOjAwOjA5LjkwMCAtLT4gMDA6MDA6MTIuNTUwCkNsaWVudCwgYW1vdW50LCBkdWUgZGF0ZS4gVGhhdOKAmXMgaXQuCgo2CjAwOjAwOjEyLjgwMCAtLT4gMDA6MDA6MTQuNTYwCldlIHJlbWluZCB5b3VyIGNsaWVudHMgb24gV2hhdHNBcHAsCgo3CjAwOjAwOjE0LjYwMCAtLT4gMDA6MDA6MTYuOTcwCnBvbGl0ZSBhdCBmaXJzdCwgYW5kIGZpcm1lciBpZiB0aGV5IHdhaXQsCgo4CjAwOjAwOjE3LjAxMCAtLT4gMDA6MDA6MTkuNzQwCndpdGggYSBzZWN1cmUgbGluayB0byBwYXkgYnkgY2FyZCBvciBFRlQuCgo5CjAwOjAwOjE5LjkwMCAtLT4gMDA6MDA6MjIuNzIwCldoZW4gdGhlIG1vbmV5IGxhbmRzLApQYXlLbGFhciBtYXRjaGVzIGl0IHRvIHRoZSBpbnZvaWNlLAoKMTAKMDA6MDA6MjIuNzYwIC0tPiAwMDowMDoyNS4wNTAKc3RvcHMgdGhlIHJlbWluZGVycywgYW5kIHNlbmRzIGEgcmVjZWlwdC4KCjExCjAwOjAwOjI1LjI2MCAtLT4gMDA6MDA6MjcuODIwClBheUtsYWFyLiBHZXQgcGFpZCB3aXRob3V0IHRoZSBjaGFzaW5nLgoKMTIKMDA6MDA6MjguMDAwIC0tPiAwMDowMDozMS4zMDAKSm9pbiB0aGUgd2FpdGxpc3QgYXQgcGF5a2xhYXIuY28uemEuDQo="></video>
+<p style="color:white;font-size:13px;margin:10px 0 0">Illustrative demo · Sample names and amounts</p></dialog>
+<script>
+const film=document.getElementById('film'),movie=film.querySelector('video')
+function playLaunch(){film.showModal();movie.play().catch(()=>{})}
+film.onclose=()=>{movie.pause();movie.currentTime=0}
+film.onclick=e=>{if(e.target===film)film.close()}
+</script></body></html>
+
+
+
+
+
