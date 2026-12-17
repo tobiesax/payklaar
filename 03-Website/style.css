@@ -143,7 +143,7 @@ header,.hero article>*,.lead,.toast{animation:arrive .62s cubic-bezier(.2,.8,.2,
 .hero .btn{animation:ring 2.1s 1s 2}
 }
 @media(prefers-reduced-motion:reduce){*,:after{transition:none!important}}
-.man{background-image:url(img/received.webp)}
+.man{background-image:url(img/received.png)}
 .hero em{color:#07553d;-webkit-text-stroke:.012em currentColor;letter-spacing:-.058em}
 p,aside,.toast span{color:#28483f}
 aside{font-size:14px}
@@ -185,3 +185,5 @@ h2,h3{text-wrap:balance}
 .hero .actions button svg{width:20px}
 }
 @media(max-width:350px){.hero .actions{grid-template-columns:1fr}.hero .actions button,.hero .actions .btn{font-size:14px}}
+.hero h1{font-size:min(5.65vw,84px);letter-spacing:-.066em;line-height:1.05}
+@media(max-width:760px){.hero h1{font-size:min(11.7vw,78px)}.hero p{text-wrap:pretty}}
